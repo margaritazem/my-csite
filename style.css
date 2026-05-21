@@ -1,0 +1,62 @@
+.item_1 {
+    display: flex;
+    aligh-item: center;
+    margin-botom: 20px;
+}
+
+.item_1 img {
+    width: 200px;
+}
+
+h1 {
+    letter-spacing: 8px;
+    font-size: 100px;
+    color: rgb(0, 63, 26);
+    text-align: center;
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+h3 {
+    font-size: 30px;
+    color: rgb(0, 63, 26);
+    text-align: center;
+    font-family: "Playwrite GB S", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+h2 {
+    word-spacing: 10px;
+    font-size: 40px;
+    text-decoration: underline;
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+img {
+    width: 500px;
+    height: 300px;
+}
+
+p {
+    font-size: 20px;
+    font-family: "Playwrite GB S", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+body {
+    background-color: rgb(255, 245, 231);
+    
+}
